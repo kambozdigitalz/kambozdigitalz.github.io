@@ -136,6 +136,12 @@ body.pre-intro .hero h1 .ln > span { transform: translateY(105%); }
 @keyframes drip { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
 .hero-tip { position: absolute; z-index: 2; right: 20px; top: 110px; font-family: var(--f-mono); font-size: .7rem; letter-spacing: .12em; color: var(--muted); text-transform: uppercase; pointer-events: none; }
 @media (max-width: 760px) { .hero-bottom { grid-template-columns: 1fr; } .hero-side { justify-items: start; } .hero-tip { display: none; } }
+/* Phones: the 3D icons get their own stage under the header, and the text starts below it, so they never cross the words */
+@media (max-width: 699.98px) {
+  .hero { --stage-top: calc(76px + env(safe-area-inset-top, 0px)); --stage-h: clamp(200px, 56vw, 260px); min-height: auto; align-items: start; }
+  #gl, .hero-fallback { top: var(--stage-top); bottom: auto; height: var(--stage-h); }
+  .hero-ui { padding-top: calc(var(--stage-top) + var(--stage-h) + 8px); }
+}
 
 /* Campaign live pill */
 .live { display: inline-flex; align-items: center; gap: .55rem; background: rgba(20,20,18,.85); border: 1px solid var(--line); backdrop-filter: blur(10px); color: var(--paper); font-size: .8rem; font-weight: 700; padding: .55rem .9rem .55rem .75rem; border-radius: 999px; white-space: nowrap; }
@@ -885,7 +891,8 @@ if (finePointer && !reduce) {
   // ---- Bodies ----
   const world = new THREE.Group(); scene.add(world);
   const bodies = [];
-  const recipe = [...Array(10).fill('yt'), ...Array(10).fill('ig'), ...Array(7).fill('chart')].sort(() => Math.random() - .5);
+  const phone = innerWidth < 700; // phones get fewer icons, in their own stage above the headline
+  const recipe = [...Array(phone ? 6 : 10).fill('yt'), ...Array(phone ? 6 : 10).fill('ig'), ...Array(phone ? 4 : 7).fill('chart')].sort(() => Math.random() - .5);
   recipe.forEach(type => {
     const mesh = type === 'yt' ? makeYT() : type === 'ig' ? makeIG() : makeChart();
     const base = type === 'yt' ? 1.08 : 1.0, s = (type === 'chart' ? .7 : .55) + Math.random() * .3;
@@ -909,8 +916,8 @@ if (finePointer && !reduce) {
 
   function resize() {
     const w = canvas.clientWidth, h = canvas.clientHeight; renderer.setSize(w, h, false);
-    camera.aspect = w / h; camera.position.z = w < 700 ? 32 : 23; camera.updateProjectionMatrix();
-    target.set(w < 700 ? 0 : 4.6, w < 700 ? 4 : .3, 0);
+    camera.aspect = w / h; camera.position.z = w < 700 ? 14 : 23; camera.updateProjectionMatrix();
+    target.set(w < 700 ? 0 : 4.6, w < 700 ? 0 : .3, 0);
   }
   new ResizeObserver(resize).observe(canvas); resize();
 
