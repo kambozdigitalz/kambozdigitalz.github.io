@@ -337,6 +337,7 @@ section { padding-block: clamp(4.5rem, 10vw, 8rem); }
 .info-row .ir-label { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; opacity: .7; display: flex; align-items: center; gap: .4rem; }
 .info-row b { font-size: 1.05rem; font-weight: 700; }
 .info-row a { font-weight: 700; }
+.ig-list { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; } .map-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .7rem; } .info-row a.map-btn { font-family: var(--f-mono); font-size: .74rem; font-weight: 600; letter-spacing: .03em; text-decoration: none; background: #0D0D0D; color: #E3BF62; border-radius: 999px; padding: .45rem .85rem; } .info-row a.map-btn:hover { background: #1c1c1a; } .info-row a.map-card { margin-top: .8rem; max-width: 560px; min-height: 150px; border-radius: 14px; display: flex; align-items: center; gap: 1rem; padding: 1.2rem 1.3rem; text-decoration: none; color: #fff; background-color: #0D0D0D; background-image: linear-gradient(rgba(210,167,65,.13) 1px, transparent 1px), linear-gradient(90deg, rgba(210,167,65,.13) 1px, transparent 1px), linear-gradient(32deg, transparent 46%, rgba(210,167,65,.35) 46.5%, rgba(210,167,65,.35) 48.5%, transparent 49%), linear-gradient(-58deg, transparent 60%, rgba(255,255,255,.12) 60.5%, rgba(255,255,255,.12) 62%, transparent 62.5%); background-size: 28px 28px, 28px 28px, 100% 100%, 100% 100%; box-shadow: 0 10px 30px rgba(11,11,10,.25); transition: transform .2s; } .info-row a.map-card:hover { transform: translateY(-2px); } .map-pin { width: 54px; height: 54px; flex: none; border-radius: 50%; display: grid; place-items: center; background: rgba(210,167,65,.15); border: 1.5px solid #D2A741; } .map-txt { display: flex; flex-direction: column; gap: .15rem; } .map-txt b { color: #fff; font-size: 1.1rem; } .map-txt small { color: rgba(255,255,255,.7); font-size: .85rem; } .map-txt em { font-style: normal; font-family: var(--f-mono); font-size: .74rem; color: #E3BF62; margin-top: .35rem; letter-spacing: .04em; }
 .copy { font: inherit; font-size: .72rem; font-family: var(--f-mono); background: transparent; border: 1px solid rgba(11,11,10,.35); color: var(--on-yellow); border-radius: 6px; padding: .1rem .45rem; margin-left: .4rem; cursor: pointer; }
 form { display: grid; gap: .8rem; background: var(--ink); color: var(--paper); border-radius: 20px; padding: 1.5rem; min-width: 0; align-content: start; }
 form h3 { font-size: var(--s1); }
@@ -448,7 +449,7 @@ document.addEventListener('submit',function(e){if(e.target&&e.target.id==='lead'
   <div class="menu-foot">
     <a href="https://www.instagram.com/kamboz_digitalz/"><svg width="18" height="18" aria-hidden="true"><use href="#i-ig"/></svg>@kamboz_digitalz</a>
     <a href="https://wa.me/919056951200"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg>+91 90569 51200</a>
-    <span>Ratia, Fatehabad · Available 24×7</span>
+    <span>Mohali, Punjab · Available 24×7</span>
   </div>
 </div>
 
@@ -654,7 +655,7 @@ document.addEventListener('submit',function(e){if(e.target&&e.target.id==='lead'
   <div class="wrap">
     <div class="sec-head">
       <div><p class="label">About us</p><h2>A small team of creators who run ads for creators</h2></div>
-      <p>We narrate your brand's journey pixel by pixel, byte by byte. Based in Ratia, working with artists everywhere.</p>
+      <p>We narrate your brand's journey pixel by pixel, byte by byte. Based in Mohali, working with artists everywhere.</p>
     </div>
     <div class="team">
       <article class="person">
@@ -677,10 +678,9 @@ document.addEventListener('submit',function(e){if(e.target&&e.target.id==='lead'
         <h2>Interesting? Let's close the deal.</h2>
         <div class="cta-info">
           <div class="info-row"><span class="ir-label"><svg width="14" height="14" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</span><b>+91 90569 51200</b><button class="copy" type="button" data-copy="+919056951200">Copy</button></div>
-          <div class="info-row"><span class="ir-label">Call</span><b>+91 82228 00449</b><button class="copy" type="button" data-copy="+918222800449">Copy</button></div>
           <div class="info-row"><span class="ir-label">Email</span><b>kambozdigitalz@gmail.com</b><button class="copy" type="button" data-copy="kambozdigitalz@gmail.com">Copy</button></div>
-          <div class="info-row"><span class="ir-label"><svg width="14" height="14" aria-hidden="true"><use href="#i-ig"/></svg>Instagram</span><a href="https://www.instagram.com/kamboz_digitalz/">@kamboz_digitalz</a></div>
-          <div class="info-row"><span class="ir-label">Head office</span><b>Shop No. 107, Model Town, near PSD Office, Ratia, Fatehabad 125051</b></div>
+          <div class="info-row"><span class="ir-label"><svg width="14" height="14" aria-hidden="true"><use href="#i-ig"/></svg>Instagram</span><span class="ig-list"><a href="https://www.instagram.com/kamboz_digitalz/">@kamboz_digitalz</a><a href="https://www.instagram.com/kamboz.productionz/">@kamboz.productionz</a></span></div>
+          <div class="info-row"><span class="ir-label">Head office</span><b>SM Heights, Sector 74, Mohali, Punjab</b><button class="copy" type="button" data-copy="SM Heights, Sector 74, Mohali, Punjab">Copy</button><div class="map-links"><a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=SM%20Heights%2C%20Sector%2074%2C%20Mohali%2C%20Punjab" target="_blank" rel="noopener">Open in Google Maps ↗</a><a class="map-btn" href="https://maps.apple.com/?q=SM%20Heights%2C%20Sector%2074%2C%20Mohali%2C%20Punjab" target="_blank" rel="noopener">Open in Apple Maps ↗</a></div><a class="map-card" href="https://www.google.com/maps/dir/?api=1&amp;destination=SM%20Heights%2C%20Sector%2074%2C%20Mohali%2C%20Punjab" target="_blank" rel="noopener" aria-label="Get directions to SM Heights, Sector 74, Mohali"><span class="map-pin" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24"><path fill="#D2A741" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg></span><span class="map-txt"><b>SM Heights</b><small>Sector 74, Mohali</small><em>Tap for directions →</em></span></a></div>
         </div>
       </div>
       <form id="lead" novalidate>
